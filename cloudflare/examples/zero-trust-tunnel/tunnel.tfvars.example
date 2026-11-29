@@ -1,0 +1,14 @@
+account_id  = "<Cloudflare Account ID"
+tunnel_name = "<Desired Tunnel Name>"
+zone_name   = "<Cloudflare Zone Name>"
+
+routes = [
+  {
+    hostname = "tv.17042021.xyz"
+    service  = "https://example.com:443"
+  },
+  {
+    hostname = "hub.17042021.xyz"
+    service  = "http://example.com:8080"
+  },
+]
